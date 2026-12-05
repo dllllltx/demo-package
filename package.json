@@ -1,0 +1,14 @@
+{
+  "name": "@gamesrauyt-max/demo-package",
+  "version": "1.0.0",
+  "description": "Учебная JavaScript-библиотека для приветствий",
+  "main": "index.js",
+  "files": ["index.js"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gamesrauyt-max/demo-package.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
